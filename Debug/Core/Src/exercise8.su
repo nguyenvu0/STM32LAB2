@@ -1,0 +1,4 @@
+exercise8.c:46:7:exercise8_init	8	static
+exercise8.c:62:7:exercise8_run	8	static
+exercise8.c:72:7:exercise8_main_loop	8	static
+exercise8.c:123:13:updateTrafficBuffer	16	static

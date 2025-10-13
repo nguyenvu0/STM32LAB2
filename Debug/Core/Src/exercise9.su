@@ -1,0 +1,6 @@
+exercise9.c:94:6:exercise9_init	16	static
+exercise9.c:109:6:exercise9_run	8	static
+exercise9.c:117:6:exercise9_main_loop	8	static
+exercise9.c:131:6:updateLEDMatrix	16	static
+exercise9.c:144:6:displayRow	24	static
+exercise9.c:154:6:enableRow	24	static

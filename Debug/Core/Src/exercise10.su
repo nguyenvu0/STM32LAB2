@@ -1,0 +1,4 @@
+exercise10.c:23:6:exercise10_init	8	static
+exercise10.c:30:6:exercise10_run	8	static
+exercise10.c:38:6:exercise10_main_loop	8	static
+exercise10.c:58:6:shift_left_matrix	16	static

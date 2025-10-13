@@ -1,0 +1,7 @@
+exercise7.c:44:7:exercise7_init	8	static
+exercise7.c:58:7:exercise7_run	8	static
+exercise7.c:67:7:exercise7_main_loop	8	static
+exercise7.c:127:7:updateClockBuffer	4	static
+exercise7.c:142:7:changeMode	4	static
+exercise7.c:148:7:increaseTime	8	static
+exercise7.c:165:7:resetTime	8	static
